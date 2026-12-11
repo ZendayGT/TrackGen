@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrackGen – Jalan Sehat Generasi Muda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="nav"><div class="logo">Track<span>Gen</span></div><div class="pill">🌿 Jalan sehat · Generasi muda</div></div>
+  <h1>Langkah kecil hari ini, tubuh bugar untuk masa depan.</h1>
+  <p>Catat setiap jalan sehatmu, pantau progres, dan jadikan bergerak sebagai gaya hidup.</p>
+</div></header>
+
+<div class="wrap">
+  <section class="stats" id="stats"></section>
+  <main>
+    <section class="panel">
+      <h2 id="formTitle">➕ Tambah jalan baru</h2>
+      <div>
+        <label for="nama">Nama rute</label>
+        <input id="nama" maxlength="60" placeholder="Misal: Simpang Lima pagi">
+        <div class="row">
+          <div><label for="tgl">Tanggal</label><input id="tgl" type="date"></div>
+          <div><label for="kat">Kategori</label>
+            <select id="kat"><option>Santai</option><option>Cepat</option><option>Bareng Teman</option><option>Tantangan</option></select></div>
+        </div>
+        <div class="row">
+          <div><label for="jarak">Jarak (km)</label><input id="jarak" type="number" min="0" step="0.1" placeholder="2.5"></div>
+          <div><label for="durasi">Durasi (menit)</label><input id="durasi" type="number" min="0" step="1" placeholder="35"></div>
+        </div>
+        <label for="cat">Catatan</label>
+        <textarea id="cat" rows="2" maxlength="200" placeholder="Cuaca, suasana hati, dll."></textarea>
+        <div class="note" id="err" style="color:var(--danger)"></div>
+        <button class="btn-main" id="save">Simpan</button>
+        <button class="btn-ghost" id="cancel" hidden>Batal edit</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>📒 Riwayat jalan sehat</h2>
+      <div class="tools">
+        <input id="q" placeholder="Cari rute…">
+        <select id="sort"><option value="new">Terbaru</option><option value="far">Terjauh</option><option value="long">Terlama</option></select>
+      </div>
+      <div class="list" id="list"></div>
+    </section>
+  </main>
+  <footer>TrackGen © 2026 · Dibuat untuk generasi yang aktif 💚</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
