@@ -1,0 +1,12 @@
+services:
+  trackgen:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: trackgen:latest
+    container_name: trackgen
+    ports:
+      - "${APP_PORT:-80}:80"
+    env_file:
+      - .env
+    restart: unless-stopped
